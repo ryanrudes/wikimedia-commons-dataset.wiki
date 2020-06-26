@@ -1,4 +1,3 @@
-# Version History
 - __v1.0__: Initial data scraper. <br/>
   * Issues:
     1.  Rare improper parsing of image directories, resulting in issues pertaining to directories not being found.
